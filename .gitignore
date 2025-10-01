@@ -11,6 +11,8 @@ __pycache__/
 build/
 develop-eggs/
 dist/
+data/
+chroma_data/
 downloads/
 eggs/
 .eggs/

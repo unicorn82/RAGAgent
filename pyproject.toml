@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ragagent"
+version = "0.1.0"
+description = "Retrieval-Augmented Generation agent with LangGraph/LangChain and Chroma."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Your Name" }]
+
+dependencies = [
+  "langgraph",
+  "langchain",
+  "langchain-core",
+  "langchain-community",
+  "langchain-openai",
+  "langchain-ollama",
+  "langchain-chroma",
+  "langchain-text-splitters",
+  "chromadb",
+  "pydantic>=2",
+  "python-dotenv",
+  "fpdf",
+  "ipython",
+  "tavily-python",
+  "beautifulsoup4",
+  "lxml",
+  "html5lib",
+  "unstructured",
+  "markdown",
+  "PyPDF2",
+  "requests",
+  "sentence-transformers",
+  "pyppeteer",
+]
+
+[project.optional-dependencies]
+dev = [
+  "black",
+  "isort",
+  "pytest",
+]
+
+[tool.hatch.metadata]
+allow-direct-references = true
